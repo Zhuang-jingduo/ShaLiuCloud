@@ -1,0 +1,6 @@
+{
+  "name": "Salix Trading Platform",
+  "description": "An international flat-designed sand willow (Salix psammophila) trading, carbon credit estimation, and ecological governance platform tailored for Inner Mongolia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
